@@ -7,7 +7,7 @@ setup(
     version=__version__,
     description='Post Assembly Variant Finder - transcriptome',
     long_description='Identifies transcriptomic structural variants from sequence assembly',
-    url='https://github.com/bcgsc/pavfinder_transcriptome.git',
+    url='https://github.com/BirolLab/pavfinder_transcriptome.git',
     author='Readman Chiu',
     author_email='rchiu@bcgsc.ca',
     license='BCCA',

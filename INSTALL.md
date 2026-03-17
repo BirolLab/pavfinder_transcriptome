@@ -5,7 +5,7 @@
 * [BWA-mem](http://bio-bwa.sourceforge.net/) v0.7.12
 * [GMAP](http://research-pub.gene.com/gmap/) 2014-12-28
 * [samtools](http://samtools.sourceforge.net/) v0.1.19
-* [BBT](http://www.bcgsc.ca/platform/bioinfo/software/biobloomtools) v3.0.0b (required) (if TAP is run in targeted mode)
+* [BBT](https://github.com/BirolLab/biobloom) v3.0.0b (required) (if TAP is run in targeted mode)
 
 *tested versions indicated, may not be the most recent version.  For BBT, v3.0.0b is required.
 
@@ -57,7 +57,7 @@ If running TAP, after installation of PVT(below) full paths of the above referen
 2. ```virtualenv <DIR>```
 3. ```source <DIR>/bin/activate```
 4. ```pip install -U cython```
-5. ```pip install git+https://github.com/bcgsc/pavfinder_transcriptome.git#egg=pavfinder_transcriptome```
+5. ```pip install git+https://github.com/BirolLab/pavfinder_transcriptome.git#egg=pavfinder_transcriptome```
 
 After successful installation, the following will be available in different sub-directories under the virtualenv directory:
 

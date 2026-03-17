@@ -16,7 +16,7 @@ As such, a pipeline that bundles the 3 analysis	steps called **TAP** (**T**ransa
  * [BWA-mem](http://bio-bwa.sourceforge.net/)
  * [GMAP](http://research-pub.gene.com/gmap/)
  * [samtools](http://samtools.sourceforge.net/)
- * [BBT](http://www.bcgsc.ca/platform/bioinfo/software/biobloomtools) (if TAP is run in targeted mode)
+ * [BBT](https://github.com/BirolLab/biobloom) (if TAP is run in targeted mode)
 
 2. Reference files
 
